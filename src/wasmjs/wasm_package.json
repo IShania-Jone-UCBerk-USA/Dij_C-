@@ -1,0 +1,21 @@
+{
+  "name": "@streamr/quick-dijkstra-wasm",
+  "version": "1.2.4",
+  "description": "Dijkstra shortest path algorithm implemented in C++ and comiled to wasm",
+  "keywords": [
+    "dijkstra", 
+    "webassembly",
+    "c++",
+    "typescript",
+    "native"
+  ],
+  "main": "quickdijkstra-wasm.js",
+  "typings": "quickdijkstra-wasm.d.ts",
+  "scripts": { 
+  },
+  "dependencies": {
+  },
+  "devDependencies": {
+  },
+  "license": "AGPL"
+}
